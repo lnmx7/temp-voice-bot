@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/temp-voice-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/tempvoice_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `Voice` `Join to Create` `discord.js` `Dark Studio`
 
 ## 🚀 Setup
